@@ -1,0 +1,7 @@
+{
+  "name": "Copy of RouteAssistant",
+  "description": "A voice-enabled logistics assistant helping drivers with their start-of-day procedures using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
